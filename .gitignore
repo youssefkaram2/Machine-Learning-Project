@@ -1,4 +1,9 @@
+.vscode/
 __pycache__/
+*.pyc
 .ipynb_checkpoints/
-.venv/
-part_a_numerical/data/processed_splits.joblib
+
+part_b_images/data/flowers/
+part_b_images/flowers_cleaned/
+part_b_images/flowers_selected/
+part_b_images/features/part_b_features.npz
